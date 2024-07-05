@@ -2,7 +2,7 @@
 
 **### Hello World pgm**
 
-activity_main.xml
+**## activity_main.xml**
 
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -31,7 +31,7 @@ activity_main.xml
 
 
 
-MainActivity.java
+**## MainActivity.java**
 
 package com.example.helloworldpgm1;
 
@@ -63,10 +63,10 @@ public class MainActivity extends AppCompatActivity {
 
 
 
-**### portrait and landsape pgm**
+**### portrait and landsape pgm 2**
 
 
-XML 
+**## XML **
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -101,7 +101,7 @@ XML
         app:layout_constraintVertical_bias="0.585" />
 </androidx.constraintlayout.widget.ConstraintLayout>
 
-JAVA
+**## JAVA**
 package com.example.pgm2screenorientation;
 
 import android.content.pm.ActivityInfo;
@@ -148,7 +148,7 @@ public class MainActivity extends AppCompatActivity {
     }
 }
 
-**### simple login page**
+**### simple login page pgm3**
 
 
 **## XML**
