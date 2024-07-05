@@ -1,4 +1,7 @@
 
+[activity_main_email.pdf](https://github.com/user-attachments/files/16104535/activity_main_email.pdf)
+[MainActivity_java_email.pdf](https://github.com/user-attachments/files/16104536/MainActivity_java_email.pdf)
+
 
 **### Hello World pgm**
 
